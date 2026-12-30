@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07110e">
+<title>VEXORA AI VIDEO EDITOR — Premium</title>
+<style>
+:root{--bg:#070c0b;--panel:#0e1714;--panel2:#111e19;--line:#20352c;--green:#00e69a;--green2:#8affd0;--muted:#8da49a;--white:#f3fff9;--red:#ff7474}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#103c2b 0,transparent 40%),var(--bg);color:var(--white);font:15px Inter,system-ui,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.sidebar{width:250px;background:#09110e;border-right:1px solid var(--line);padding:25px 16px;display:flex;flex-direction:column;flex-shrink:0}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 30px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#00e69a,#08734f);display:grid;place-items:center;color:#04120c;font-weight:1000;font-size:21px;box-shadow:0 0 24px #00e69a40}.brand strong{letter-spacing:2px;font-size:16px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:3px;margin-top:3px}.navlabel{color:#61786d;font-size:10px;letter-spacing:2px;padding:14px 12px 8px}.nav button{display:flex;align-items:center;gap:12px;width:100%;padding:12px;border:0;background:transparent;color:#a9beb4;border-radius:10px;text-align:left;margin:3px 0}.nav button.active,.nav button:hover{background:#10271d;color:var(--green)}.nav .ico{width:20px;text-align:center}.sidebottom{margin-top:auto}.planbox{background:linear-gradient(145deg,#102c20,#0c1913);border:1px solid #28533e;border-radius:14px;padding:15px;margin:15px 3px}.planbox small{color:var(--muted)}.planbox strong{display:block;margin:7px 0}.planbox button{width:100%;background:var(--green);border:0;border-radius:8px;padding:9px;font-weight:800;color:#04130c}.profile{display:flex;align-items:center;gap:10px;padding:14px 8px 0;border-top:1px solid var(--line);font-size:13px}.avatar{width:34px;height:34px;border-radius:50%;background:#174b36;display:grid;place-items:center;color:var(--green);font-weight:800}.profile small{display:block;color:var(--muted)}main{flex:1;min-width:0;padding:28px clamp(18px,4vw,55px) 60px;max-width:1500px;margin:auto;width:100%}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:30px}.eyebrow{color:var(--green);font-size:11px;letter-spacing:2px;font-weight:800}.topbar h1{font-size:clamp(24px,3vw,34px);margin:7px 0}.top-actions{display:flex;gap:10px;align-items:center}.pill{border:1px solid var(--line);border-radius:30px;padding:9px 13px;color:#b8c9c1;font-size:12px}.pill b{color:var(--green)}.btn{border:1px solid var(--line);border-radius:10px;padding:11px 16px;background:#14221b;color:var(--white);font-weight:700}.btn.primary{background:var(--green);color:#04130c;border-color:var(--green)}.btn:hover{filter:brightness(1.1)}.hero{background:linear-gradient(110deg,#10281d,#0b1712 70%);border:1px solid #24513a;border-radius:20px;padding:28px;position:relative;overflow:hidden;margin-bottom:22px}.hero:after{content:"V";position:absolute;right:6%;top:-70px;font-size:260px;font-weight:1000;color:#00e69a0b}.hero h2{font-size:clamp(22px,3vw,30px);margin:8px 0}.hero p{color:#a5b9af;max-width:650px;line-height:1.65}.hero .btn{margin-top:10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 28px}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin:8px 0 4px}.stat span{font-size:11px;color:var(--green)}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:28px 0 14px}.sectionhead h2{font-size:19px;margin:0}.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.tool{background:linear-gradient(160deg,#111e18,#0b1310);border:1px solid var(--line);border-radius:15px;padding:17px;min-height:155px;cursor:pointer;transition:.2s}.tool:hover,.tool.selected{border-color:var(--green);transform:translateY(-2px);box-shadow:0 10px 30px #00e69a12}.tool .symbol{width:38px;height:38px;border-radius:11px;background:#123626;color:var(--green);display:grid;place-items:center;font-size:18px;margin-bottom:13px}.tool strong{display:block;margin-bottom:7px}.tool p{font-size:12px;color:var(--muted);line-height:1.5;margin:0}.workspace{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr);gap:16px}.upload{border:1px dashed #3b7056;border-radius:14px;background:#0b1510;min-height:245px;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px;position:relative}.upload.drag{border-color:var(--green);background:#10251a}.upload input{display:none}.upload .upicon{font-size:32px;color:var(--green)}.upload h3{margin:10px 0 5px}.upload p{color:var(--muted);font-size:12px}.preview{max-width:100%;max-height:260px;border-radius:10px;display:none;margin:12px auto}.field{margin:13px 0}.field label{display:block;font-size:12px;color:#a8bbb1;margin-bottom:7px}.field select,.field input{width:100%;background:#09120e;color:var(--white);border:1px solid var(--line);border-radius:9px;padding:11px}.notice{border:1px solid #5d4a26;background:#211b0e;color:#e9cc8b;border-radius:10px;padding:12px;font-size:12px;line-height:1.5;margin-top:14px}.status{font-size:12px;color:var(--muted);margin-top:12px;min-height:18px}.history{width:100%;border-collapse:collapse;font-size:13px}.history th,.history td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line)}.history th{color:var(--muted);font-weight:500}.badge{font-size:10px;border-radius:20px;padding:5px 8px;background:#242d28;color:#b6c8be}.empty{text-align:center;color:var(--muted);padding:25px}.page{display:none}.page.active{display:block}.subgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.adminnote{border:1px solid var(--line);background:#0b1510;border-radius:12px;padding:16px;color:var(--muted);font-size:13px;line-height:1.6}.mobilemenu{display:none}
+@media(max-width:1050px){.tools{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.sidebar{width:70px;padding:18px 8px}.brand{padding:0 8px 25px}.brand div:last-child,.navlabel,.nav button .label,.planbox,.profile div:last-child{display:none}.nav button{justify-content:center;padding:13px 5px}.nav .ico{font-size:18px}.profile{justify-content:center}.workspace{grid-template-columns:1fr}.tools{grid-template-columns:repeat(2,1fr)}main{padding:20px 14px}.topbar{align-items:flex-start}.top-actions .pill{display:none}.hero{padding:22px}.subgrid{grid-template-columns:1fr}}
+@media(max-width:430px){.tools{grid-template-columns:1fr 1fr}.tool{padding:13px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">V</div><div><strong>VEXORA</strong><small>AI VIDEO EDITOR</small></div></div>
+ <div class="navlabel">WORKSPACE</div>
+ <nav class="nav">
+  <button class="active" data-page="dashboard"><span class="ico">▦</span><span class="label">Dashboard</span></button>
+  <button data-page="editor"><span class="ico">✦</span><span class="label">AI Editor</span></button>
+  <button data-page="history"><span class="ico">◷</span><span class="label">Meus projetos</span></button>
+ </nav>
+ <div class="navlabel">CONTA</div>
+ <nav class="nav">
+  <button data-page="plans"><span class="ico">◇</span><span class="label">Planos e créditos</span></button>
+  <button data-page="settings"><span class="ico">⚙</span><span class="label">Definições</span></button>
+ </nav>
+ <div class="sidebottom">
+  <div class="planbox"><small>O TEU PLANO</small><strong>Free · 0 créditos</strong><button data-goto="plans">Fazer upgrade ↗</button></div>
+  <div class="profile"><div class="avatar">U</div><div>Utilizador<small>Conta de demonstração</small></div></div>
+ </div>
+</aside>
+<main>
+<header class="topbar"><div><div class="eyebrow">STUDIO CRIATIVO COM IA</div><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><div class="pill">Créditos: <b id="creditCount">0</b></div><button class="btn primary" data-goto="editor">＋ Novo projeto</button></div></header>
+
+<section class="page active" id="dashboard">
+ <div class="hero"><div class="eyebrow">CREATE WITHOUT LIMITS</div><h2>Transforma vídeos em conteúdo extraordinário.</h2><p>Um espaço de edição inteligente para criar reels, adicionar legendas, gerar voz e preparar vídeos para as tuas plataformas favoritas.</p><button class="btn primary" data-goto="editor">Começar a editar →</button></div>
+ <div class="stats">
+  <div class="stat"><small>Projetos criados</small><strong id="projectCount">0</strong><span>Os teus projetos</span></div>
+  <div class="stat"><small>Vídeos processados</small><strong>0</strong><span>Processamento real via API</span></div>
+  <div class="stat"><small>Créditos disponíveis</small><strong id="creditStat">0</strong><span>Plano não configurado</span></div>
+  <div class="stat"><small>Estado da plataforma</small><strong style="font-size:18px">Preparação</strong><span>Backend por ligar</span></div>
+ </div>
+ <div class="sectionhead"><h2>Ferramentas de IA</h2><span class="eyebrow">5 POWER TOOLS</span></div>
+ <div class="tools">
+  <div class="tool" data-tool="Viral AI"><div class="symbol">↗</div><strong>Viral AI</strong><p>Analisa o conteúdo e prepara cortes para maior retenção.</p></div>
+  <div class="tool" data-tool="Auto Captions AI"><div class="symbol">▤</div><strong>Auto Captions AI</strong><p>Geração e sincronização de legendas automáticas.</p></div>
+  <div class="tool" data-tool="AI Voice"><div class="symbol">♫</div><strong>AI Voice</strong><p>Narração com vozes sintéticas e opções de idioma.</p></div>
+  <div class="tool" data-tool="Smart Reels AI"><div class="symbol">▣</div><strong>Smart Reels AI</strong><p>Adaptação de vídeos para formatos verticais.</p></div>
+  <div class="tool" data-tool="One Click Edit"><div class="symbol">✧</div><strong>One Click Edit</strong><p>Fluxo de edição automática num só pedido.</p></div>
+ </div>
+ <div class="sectionhead"><h2>Começa um novo projeto</h2><button class="btn" data-goto="editor">Abrir editor →</button></div>
+ <div class="adminnote">A interface está pronta para ligação ao backend. O processamento só será iniciado quando as funções de servidor e o fornecedor externo de vídeo/IA estiverem configurados.</div>
+</section>
+
+<section class="page" id="editor">
+ <div class="sectionhead"><h2>Editor inteligente</h2><span class="eyebrow">CREATE EDIT</span></div>
+ <div class="workspace">
+  <div class="card">
+   <h3 style="margin-top:0">1. Envia o teu vídeo</h3>
+   <label class="upload" id="dropArea" for="videoFile"><div><div class="upicon">⇧</div><h3>Arrasta o vídeo para aqui</h3><p>ou clica para escolher um ficheiro · MP4, MOV, WEBM</p><input id="videoFile" type="file" accept="video/mp4,video/quicktime,video/webm"><video id="preview" class="preview" controls></video><div id="fileName" class="status"></div></div></label>
+   <div class="field"><label>2. Escolhe a ferramenta</label><select id="toolSelect"><option>Viral AI</option><option>Auto Captions AI</option><option>AI Voice</option><option>Smart Reels AI</option><option>One Click Edit</option></select></div>
+   <div class="field"><label>3. Plataforma de destino</label><select id="platform"><option>TikTok · 9:16</option><option>Instagram Reels · 9:16</option><option>YouTube Shorts · 9:16</option><option>YouTube · 16:9</option><option>Facebook · 4:5</option></select></div>
+   <div class="field"><label>Estilo de edição</label><select id="style"><option>Dinâmico e viral</option><option>Profissional e limpo</option><option>Cinematográfico</option><option>Podcast / entrevista</option><option>Legendas destacadas</option></select></div>
+   <button class="btn primary" style="width:100%;padding:14px" id="createBtn">CRIAR EDIT →</button>
+   <div class="status" id="editorStatus" role="status">Backend: a configurar.</div>
+  </div>
+  <div class="card">
+   <h3 style="margin-top:0">Configuração do projeto</h3>
+   <p style="color:var(--muted);font-size:13px;line-height:1.6">O vídeo será enviado para armazenamento seguro e encaminhado a uma função de servidor. O serviço externo poderá executar FFmpeg, análise de vídeo e modelos de IA.</p>
+   <div class="notice"><b>Integração necessária</b><br>O editor envia o vídeo para o teu backend Node.js. O processamento real depende de um fornecedor de vídeo/IA configurado no servidor.</div>
+   <div class="sectionhead"><h2 style="font-size:15px">Pipeline esperado</h2></div>
+   <div class="adminnote">① Upload seguro<br>② Registo do projeto na base de dados<br>③ Verificação de créditos<br>④ Processamento externo com FFmpeg/IA<br>⑤ Atualização do estado pelo backend<br>⑥ Disponibilização do ficheiro final</div>
+  </div>
+ </div>
+</section>
+
+<section class="page" id="history">
+ <div class="sectionhead"><h2>Os meus projetos</h2><button class="btn" data-goto="editor">＋ Novo projeto</button></div>
+ <div class="card"><table class="history"><thead><tr><th>PROJETO</th><th>FERRAMENTA</th><th>ESTADO</th><th>DATA</th></tr></thead><tbody id="historyBody"><tr><td colspan="4" class="empty">Ainda não tens projetos.</td></tr></tbody></table></div>
+</section>
+<section class="page" id="plans">
+ <div class="sectionhead"><h2>Planos e créditos</h2></div>
+ <div class="subgrid">
+  <div class="card"><div class="eyebrow">STARTER</div><h2>Grátis</h2><p style="color:var(--muted)">Para conhecer a plataforma.</p><h3>0 MT</h3><p>Conta e projetos</p><p>Créditos definidos pelo administrador</p><button class="btn" disabled>Plano atual (modelo)</button></div>
+  <div class="card" style="border-color:#238557"><div class="eyebrow">CREATOR</div><h2>Creator</h2><p style="color:var(--muted)">Para criadores de conteúdo.</p><h3>Preço por configurar</h3><p>Pacote de créditos</p><p>Processamento prioritário</p><button class="btn primary" disabled>Pagamento por integrar</button></div>
+  <div class="card"><div class="eyebrow">PRO STUDIO</div><h2>Pro</h2><p style="color:var(--muted)">Para equipas e profissionais.</p><h3>Preço por configurar</h3><p>Mais minutos de vídeo</p><p>Gestão de equipa</p><button class="btn" disabled>Pagamento por integrar</button></div>
+ </div>
+ <div class="notice">Os preços, créditos, pagamentos e renovações devem ser definidos no painel Base44 e validados no servidor. Não são cobrados pagamentos nesta versão HTML.</div>
+</section>
+<section class="page" id="settings">
+ <div class="sectionhead"><h2>Definições e integrações</h2></div>
+ <div class="card"><h3>Estado técnico</h3><p>Interface HTML ligada por API a um backend Node.js. Configura autenticação, armazenamento e fornecedor de vídeo/IA antes de disponibilizar publicamente.</p><div class="adminnote"><b>Variáveis de servidor recomendadas</b><br>VIDEO_PROVIDER_API_KEY<br>VIDEO_PROVIDER_ENDPOINT<br>AI_PROVIDER_API_KEY<br>WEBHOOK_SECRET<br><br>Guardar como secrets no backend Base44. Nunca inserir chaves secretas neste ficheiro HTML.</div></div>
+</section>
+</main></div>
+<script>
+const pages=[...document.querySelectorAll('.page')], nav=[...document.querySelectorAll('[data-page]')];
+function go(name){pages.forEach(p=>p.classList.toggle('active',p.id===name));nav.forEach(n=>n.classList.toggle('active',n.dataset.page===name));const titles={dashboard:'Dashboard',editor:'AI Video Editor',history:'Meus projetos',plans:'Planos e créditos',settings:'Definições'};document.getElementById('pageTitle').textContent=titles[name]||'Dashboard';}
+nav.forEach(n=>n.addEventListener('click',()=>go(n.dataset.page)));
+document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.goto)));
+document.querySelectorAll('[data-tool]').forEach(t=>t.addEventListener('click',()=>{document.getElementById('toolSelect').value=t.dataset.tool;go('editor');document.querySelectorAll('[data-tool]').forEach(x=>x.classList.remove('selected'));t.classList.add('selected')}));
+const fileInput=document.getElementById('videoFile'),preview=document.getElementById('preview'),fileName=document.getElementById('fileName'),drop=document.getElementById('dropArea');
+fileInput.addEventListener('change',()=>{const f=fileInput.files[0];if(!f)return;if(!f.type.startsWith('video/')){fileName.textContent='Formato de vídeo não suportado.';return;}preview.src=URL.createObjectURL(f);preview.style.display='block';fileName.textContent=f.name+' · '+(f.size/1024/1024).toFixed(1)+' MB';});
+['dragenter','dragover'].forEach(e=>drop.addEventListener(e,x=>{x.preventDefault();drop.classList.add('drag')}));
+['dragleave','drop'].forEach(e=>drop.addEventListener(e,x=>{x.preventDefault();drop.classList.remove('drag')}));
+drop.addEventListener('drop',e=>{const f=e.dataTransfer.files[0];if(!f)return;const dt=new DataTransfer();dt.items.add(f);fileInput.files=dt.files;fileInput.dispatchEvent(new Event('change'));});
+// Altera este endereço depois de publicares o backend Node.js.
+const API_BASE_URL = 'http://localhost:3000';
+document.getElementById('createBtn').addEventListener('click', async () => {
+  const f = fileInput.files[0];
+  const status = document.getElementById('editorStatus');
+  const btn = document.getElementById('createBtn');
+  if (!f) { status.textContent = 'Seleciona primeiro um vídeo.'; return; }
+
+  const data = new FormData();
+  data.append('video', f);
+  data.append('tool', document.getElementById('toolSelect').value);
+  data.append('platform', document.getElementById('platform').value);
+  data.append('style', document.getElementById('style').value);
+
+  btn.disabled = true;
+  status.textContent = 'A enviar vídeo ao backend...';
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/process-video`, {
+      method: 'POST',
+      body: data
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || `Erro HTTP ${response.status}`);
+
+    status.textContent = result.message || 'Pedido recebido pelo backend.';
+    if (result.output_url) {
+      const link = document.createElement('a');
+      link.href = result.output_url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = ' Abrir vídeo processado';
+      link.style.color = 'var(--green)';
+      status.appendChild(link);
+    } else if (result.job_id) {
+      status.textContent += ` ID do trabalho: ${result.job_id}.`;
+    }
+  } catch (err) {
+    status.textContent = `Falha na ligação: ${err.message}. Confirma se o backend está online e se API_BASE_URL está correto.`;
+  } finally {
+    btn.disabled = false;
+  }
+});
+</script>
+</body></html>
